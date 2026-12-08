@@ -31,7 +31,7 @@ It started as a hobby project for my daughter and is meant as a template for oth
 | Calendar | What's on today? (kindergarten/school, appointments, birthdays) |
 | Voice | "Lumi, play …" – simple voice commands |
 | Joystick | Move through tiles, press to select |
-| Avatar | Lumi as a playful character that dresses up for the weather and the day |
+| Avatar | Lumi as a little girl who dresses up for the weather and the day |
 
 ## How it fits together
 
@@ -49,7 +49,7 @@ Lumi shows up in the Apple Home app as a HomeKit accessory with a few buttons. E
 
 ## The avatar
 
-Lumi gets a simple black-and-white character that looks crisp on e-paper. Accessories change with the weather or the day: a beanie when it's cold, sunglasses when it's sunny, a party hat on birthdays.
+Lumi is a little girl with arms and legs, drawn in simple black and white so she looks crisp on e-paper. Her accessories change with the weather or the day: a beanie and scarf when it's cold, sunglasses when it's sunny, an umbrella and boots when it rains, a party hat on birthdays.
 
 Proposals: [docs/avatar.md](docs/avatar.md)
 

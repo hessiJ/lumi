@@ -14,11 +14,15 @@ Lumi gets a character that greets the child, reacts to input and dresses up for 
 
 ## Proposals
 
-| | Character | Idea | Pros | Cons |
-|---|---|---|---|---|
-| A | Snow spirit | "lumi" = snow; a round, soft little spirit | Simplest shape, reads well at small size, accessories fit easily on the round head | Could be read as a "ghost" |
-| B | Owl | wise, knows the weather and the plans | Classic kids' character, very expressive eyes | More detail, accessories compete with ear tufts |
-| C | Little bulb | "lumen" = light; Lumi lights up the day | Fits the name, the bulb can "glow" (rays) when active | Hats on a bulb look less natural |
+Lumi is a little girl with arms and legs, drawn in a simple, chibi-like style: big round head, small body, stick limbs. The three proposals differ in hairstyle and dress, so they stay easy to tell apart even at small size.
+
+| | Hairstyle | Dress | Notes |
+|---|---|---|---|
+| A | Pigtails | Dotted | Most playful; pigtails can swing (two frames) when Lumi is happy |
+| B | Bob with bangs | Striped hem | Calm, clean silhouette; hats sit nicely on the round bob |
+| C | Space buns | Collar and button | Very recognizable outline, even as a tiny icon |
+
+The face (eyes, cheeks, mouth), arms and legs are shared by all three, so expressions and poses only need to be drawn once.
 
 ## Accessories (ideas)
 
@@ -26,7 +30,7 @@ Lumi gets a character that greets the child, reacts to input and dresses up for 
 |---|---|
 | Cold (< 5 °C) | Beanie, scarf |
 | Sunny | Sunglasses |
-| Rain | Umbrella, rain drops |
+| Rain | Umbrella, rain boots, rain drops |
 | Snow | Snowflakes around Lumi |
 | Birthday in the calendar | Party hat |
 | Kindergarten/school day | Backpack |
@@ -37,7 +41,7 @@ The calendar can drive accessories via keywords or emoji in the event title, e.g
 
 ## Next steps
 
-- [ ] Pick a character
+- [ ] Pick a hairstyle (A, B or C)
 - [ ] Test on the real display (size, refresh, contrast)
-- [ ] Draw expressions (happy, listening, sleepy, surprised)
+- [ ] Draw expressions (happy, listening, sleepy, surprised) and poses (waving, dancing)
 - [ ] Convert SVG to 1-bit bitmaps for the firmware (e.g. a script in `tools/`)
