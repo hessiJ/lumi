@@ -26,26 +26,32 @@ The antenna is also a status indicator:
 
 All moods stay readable down to 25 % (icon size).
 
-## Accessories (ideas)
+## Accessories
 
-| Trigger | Accessory |
-|---|---|
-| Cold (< 5 °C) | Beanie, scarf |
-| Sunny | Sunglasses |
-| Rain | Umbrella, rain boots, rain drops |
-| Snow | Snowflakes around Lumi |
-| Birthday in the calendar | Party hat |
-| Kindergarten/school day | Backpack |
-| Swimming | Swim goggles |
-| Evening | Night cap, closed eyes |
+![Lumi accessories](../assets/avatar/accessories.svg)
 
-The calendar can drive accessories via keywords or emoji in the event title, e.g. "🎂" → party hat, "🏊" → swim goggles.
+Accessories are separate layers on top of the base character; items on the head follow the head tilt. The antenna always stays visible – it even pokes through the beanie.
+
+| Source | Trigger | Accessory |
+|---|---|---|
+| Weather | Cold (< 5 °C) | Beanie + scarf |
+| Weather | Sunny | Sunglasses + sun |
+| Weather | Rain | Umbrella + rain drops |
+| Weather | Snow | Earmuffs + snowflakes |
+| Weather | Windy | Kite |
+| Calendar | Birthday | Party hat + confetti |
+| Calendar | Kindergarten/school day | Backpack |
+| Calendar | Swimming | Goggles + swim ring |
+| Calendar | Visit (e.g. grandparents) | Flowers + heart |
+| Calendar | Music lesson | Notes |
+
+Calendar events are matched by keywords or emoji in the event title, e.g. "🎂" or "birthday" → party hat, "🏊" or "swimming" → goggles. If several apply, calendar wins over weather for the head; body items (scarf, backpack) can combine.
 
 ## Next steps
 
 - [x] Pick a hairstyle: bunches
 - [x] Level of detail: minimal, big head, antenna curl
-- [ ] Redraw accessories for the big head (antenna poking through the beanie)
+- [x] Accessories for weather and calendar
 - [ ] Test on the real display (size, refresh, contrast)
 - [ ] Draw expressions (happy, listening, sleepy, surprised) and poses (waving, dancing)
 - [ ] Convert SVG to 1-bit bitmaps for the firmware (e.g. a script in `tools/`)
