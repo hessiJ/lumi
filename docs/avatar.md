@@ -14,15 +14,15 @@ Lumi gets a character that greets the child, reacts to input and dresses up for 
 
 ## Proposals
 
-Lumi is a little girl with arms and legs, drawn in a simple, chibi-like style: big round head, small body, stick limbs. The three proposals differ in hairstyle and dress, so they stay easy to tell apart even at small size.
+Lumi is a little girl with arms and legs, drawn as simply as possible: a round head, a bell-shaped dress, stick arms and legs. She is shown in a playful pose: waving, one foot kicked up, head slightly tilted. The three proposals differ only in hairstyle.
 
-| | Hairstyle | Dress | Notes |
-|---|---|---|---|
-| A | Pigtails | Dotted | Most playful; pigtails can swing (two frames) when Lumi is happy |
-| B | Bob with bangs | Striped hem | Calm, clean silhouette; hats sit nicely on the round bob |
-| C | Space buns | Collar and button | Very recognizable outline, even as a tiny icon |
+| | Hairstyle | Notes |
+|---|---|---|
+| A | Bunches | Round and cheerful, clear silhouette |
+| B | Bob | Calm, simple shape; hats sit nicely |
+| C | Big bow | Most playful; the bow can wiggle or change (e.g. a flower in spring) |
 
-The face (eyes, cheeks, mouth), arms and legs are shared by all three, so expressions and poses only need to be drawn once.
+Body, face and poses are shared by all three, so expressions and poses only need to be drawn once.
 
 ## Accessories (ideas)
 
