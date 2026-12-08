@@ -51,9 +51,9 @@ Lumi shows up in the Apple Home app as a HomeKit accessory with a few buttons. E
 
 Lumi is a little girl with arms and legs, drawn in simple black and white so she looks crisp on e-paper. Her accessories change with the weather or the day: a beanie and scarf when it's cold, sunglasses when it's sunny, an umbrella and boots when it rains, a party hat on birthdays.
 
-Proposals: [docs/avatar.md](docs/avatar.md)
+Details: [docs/avatar.md](docs/avatar.md)
 
-![Avatar proposals](assets/avatar/proposals.svg)
+![Lumi avatar](assets/avatar/lumi.svg)
 
 ## Repository layout
 

@@ -2,7 +2,7 @@
 
 Lumi gets a character that greets the child, reacts to input and dresses up for the day.
 
-![Avatar proposals](../assets/avatar/proposals.svg)
+![Lumi avatar](../assets/avatar/lumi.svg)
 
 ## Design rules for e-paper
 
@@ -12,17 +12,18 @@ Lumi gets a character that greets the child, reacts to input and dresses up for 
 - **Few, slow changes.** E-paper refreshes slowly and flickers on a full refresh. Expressions change only on events (button press, wake-up), not as animations.
 - **Accessories as separate layers** drawn on top of the base character, so they can be combined (e.g. beanie + umbrella).
 
-## Proposals
+## Character
 
-Lumi is a little girl with arms and legs, drawn as simply as possible: a round head, a bell-shaped dress, stick arms and legs. She is shown in a playful pose: waving, one foot kicked up, head slightly tilted. The three proposals differ only in hairstyle.
+Lumi is a little girl with bunches, arms and legs, shown in a playful pose: waving, one foot kicked up, head slightly tilted. No freckles or cheeks, so the face stays clean.
 
-| | Hairstyle | Notes |
-|---|---|---|
-| A | Bunches | Round and cheerful, clear silhouette |
-| B | Bob | Calm, simple shape; hats sit nicely |
-| C | Big bow | Most playful; the bow can wiggle or change (e.g. a flower in spring) |
+There are two levels of detail:
 
-Body, face and poses are shared by all three, so expressions and poses only need to be drawn once.
+| | Version | Shapes | Use |
+|---|---|---|---|
+| 1 | Simple | Shoes, wave lines, open smile | Large, e.g. greeting screen |
+| 2 | Minimal | Only circles and lines: dot eyes, line smile, triangle dress | Everyday screen and small icons; still readable at 25 % |
+
+Both share the same head position, so all accessories fit both.
 
 ## Accessories (ideas)
 
@@ -41,7 +42,8 @@ The calendar can drive accessories via keywords or emoji in the event title, e.g
 
 ## Next steps
 
-- [ ] Pick a hairstyle (A, B or C)
+- [x] Pick a hairstyle: bunches
+- [ ] Pick the level of detail (simple or minimal)
 - [ ] Test on the real display (size, refresh, contrast)
 - [ ] Draw expressions (happy, listening, sleepy, surprised) and poses (waving, dancing)
 - [ ] Convert SVG to 1-bit bitmaps for the firmware (e.g. a script in `tools/`)
