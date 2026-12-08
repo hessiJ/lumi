@@ -1,25 +1,51 @@
-# HomePod mini ansteuern
+# Audio: HomePod mini, Apple Music and the Home app
 
-## Das Problem
+## Idea
 
-Apple bietet keine offizielle Schnittstelle, mit der ein Fremdgerät gezielt einen bestimmten Titel oder ein Album aus Apple Music auf einem HomePod starten kann.
+Lumi does not talk to the HomePod directly. Instead, Lumi becomes a **HomeKit accessory** that appears in the Apple Home app. The Home app's automations then do the actual work: "When Lumi button 3 is pressed → play album X on the HomePod".
 
-## Was einfach geht
+```
+Joystick press on a tile
+  → Lumi (HomeKit accessory) reports "button 3 pressed"
+  → Home automation runs on the home hub (HomePod mini)
+  → HomePod plays the chosen album/playlist from Apple Music
+```
 
-Mit [pyatv](https://pyatv.dev/) (Python) kann die Bridge per AirPlay:
+## Building blocks
 
-- Play/Pause, vor/zurück
-- Lautstärke setzen
-- „Was läuft gerade?“ abfragen
+| Part | What it does |
+|---|---|
+| [HomeSpan](https://github.com/HomeSpan/HomeSpan) | Arduino library (MIT) that turns an ESP32 into a native HomeKit accessory, no bridge needed |
+| Stateless programmable switch | HomeKit service for buttons; each one supports single press, double press and long press = 3 triggers |
+| Home automation "Play audio" | Plays an item from Apple Music on a HomePod, with optional volume |
+| Home automation "Pause audio" | Stops playback |
+| Home hub | The HomePod mini itself; automations run even when no iPhone is at home |
 
-## Wege zum gezielten Starten von Inhalten (zu prüfen)
+## Setup for parents (planned)
 
-| Weg | Idee | Einschätzung |
-|---|---|---|
-| Kurzbefehle auf Mac/iPhone | Die Bridge löst einen Kurzbefehl aus, der „Album X auf HomePod abspielen“ ausführt | Vielversprechend, braucht ein Apple-Gerät, das immer an ist |
-| Home Assistant | Apple-TV-/HomePod-Integration (basiert auf pyatv) | Gut für die Steuerung, gezieltes Starten eingeschränkt |
-| AirPlay-Streaming von der Bridge | Die Bridge streamt eigene Audiodateien (z. B. gekaufte Hörspiele) per AirPlay an den HomePod | Unabhängig von Apple Music, Inhalte müssen lokal vorliegen |
+1. Flash Lumi and pair it in the Home app with its setup code.
+2. Lumi appears with e.g. 8 buttons ("Tile 1" … "Tile 8").
+3. For each tile, create an automation in the Home app: *Tile 1, single press → Play audio → album "…" on HomePod (kids' room), volume 30 %*.
+4. In Lumi's configuration, give each tile a title and an icon so it matches the automation.
 
-## Nächster Schritt
+## Pros and cons
 
-Einen kleinen Versuchsaufbau mit pyatv und einem Kurzbefehl machen, um zu prüfen, welcher Weg zuverlässig funktioniert.
+**Pros**
+- Uses official Apple features only, no reverse-engineered protocols.
+- No extra server needed for audio.
+- Parents choose content in a familiar app; kids can only play what is set up.
+- Volume can be capped per automation.
+
+**Cons / to verify**
+- Every tile needs one automation that has to be set up by hand.
+- Lumi cannot read back what is playing (title, progress). The display can only show what was last started.
+- Number of buttons per accessory: to be tested how many are practical.
+- HomeKit pairing on a battery device: Lumi must stay reachable in Wi-Fi; to be tested with deep sleep.
+
+## Alternatives (if HomeKit does not work out)
+
+| Approach | Idea |
+|---|---|
+| [pyatv](https://pyatv.dev/) on a bridge | Play/pause/volume and "now playing" via AirPlay; starting specific Apple Music content is limited |
+| Apple Shortcuts | A bridge triggers a shortcut on a Mac/iPhone that plays a specific album |
+| AirPlay streaming | A bridge streams local audio files to the HomePod, independent of Apple Music |

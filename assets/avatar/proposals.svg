@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 960 660" width="960" height="660" font-family="Helvetica, Arial, sans-serif">
+  <!-- Lumi avatar proposals. Pure black and white, thick strokes, dither patterns instead of grey:
+       renders crisply on a 1-bit e-paper display. License: CC BY 4.0 -->
+  <defs>
+    <pattern id="dots" width="6" height="6" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.4" fill="#000"/>
+    </pattern>
+    <pattern id="stripes" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="4" height="10" fill="#000"/>
+    </pattern>
+
+    <!-- A: Snow spirit -->
+    <g id="snowy">
+      <path d="M30,110 C30,55 60,20 100,20 C140,20 170,55 170,110 L170,170 Q156,186 142,170 Q128,154 114,170 Q100,186 86,170 Q72,154 58,170 Q44,186 30,170 Z"
+            fill="#fff" stroke="#000" stroke-width="6" stroke-linejoin="round"/>
+      <path d="M30,128 Q14,124 16,106" fill="none" stroke="#000" stroke-width="6" stroke-linecap="round"/>
+      <path d="M170,128 Q186,124 184,106" fill="none" stroke="#000" stroke-width="6" stroke-linecap="round"/>
+      <circle cx="78" cy="96" r="14" fill="#000"/>
+      <circle cx="83" cy="90" r="5" fill="#fff"/>
+      <circle cx="122" cy="96" r="14" fill="#000"/>
+      <circle cx="127" cy="90" r="5" fill="#fff"/>
+      <ellipse cx="60" cy="122" rx="11" ry="7" fill="url(#dots)"/>
+      <ellipse cx="140" cy="122" rx="11" ry="7" fill="url(#dots)"/>
+      <path d="M88,118 Q100,132 112,118" fill="none" stroke="#000" stroke-width="5" stroke-linecap="round"/>
+    </g>
+
+    <!-- B: Owl -->
+    <g id="owl">
+      <path d="M50,70 L42,24 L82,52 Z" fill="#fff" stroke="#000" stroke-width="6" stroke-linejoin="round"/>
+      <path d="M150,70 L158,24 L118,52 Z" fill="#fff" stroke="#000" stroke-width="6" stroke-linejoin="round"/>
+      <ellipse cx="100" cy="112" rx="64" ry="72" fill="#fff" stroke="#000" stroke-width="6"/>
+      <path d="M40,108 Q28,140 52,168" fill="none" stroke="#000" stroke-width="5" stroke-linecap="round"/>
+      <path d="M160,108 Q172,140 148,168" fill="none" stroke="#000" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="76" cy="92" r="23" fill="#fff" stroke="#000" stroke-width="5"/>
+      <circle cx="124" cy="92" r="23" fill="#fff" stroke="#000" stroke-width="5"/>
+      <circle cx="78" cy="94" r="11" fill="#000"/>
+      <circle cx="82" cy="90" r="4" fill="#fff"/>
+      <circle cx="122" cy="94" r="11" fill="#000"/>
+      <circle cx="126" cy="90" r="4" fill="#fff"/>
+      <path d="M91,114 L109,114 L100,128 Z" fill="#000" stroke="#000" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M72,146 q7,8 14,0 q7,8 14,0 q7,8 14,0 q7,8 14,0" fill="none" stroke="#000" stroke-width="4" stroke-linecap="round"/>
+      <path d="M79,162 q7,8 14,0 q7,8 14,0 q7,8 14,0" fill="none" stroke="#000" stroke-width="4" stroke-linecap="round"/>
+      <path d="M84,184 v8 M116,184 v8" stroke="#000" stroke-width="5" stroke-linecap="round"/>
+    </g>
+
+    <!-- C: Little light bulb -->
+    <g id="bulb">
+      <path d="M100,4 V14 M56,16 L63,25 M144,16 L137,25 M24,50 L34,55 M176,50 L166,55" stroke="#000" stroke-width="5" stroke-linecap="round"/>
+      <path d="M100,26 C140,26 160,55 160,88 C160,114 144,126 134,140 L134,152 L66,152 L66,140 C56,126 40,114 40,88 C40,55 60,26 100,26 Z"
+            fill="#fff" stroke="#000" stroke-width="6" stroke-linejoin="round"/>
+      <rect x="68" y="152" width="64" height="11" rx="3" fill="#000"/>
+      <rect x="72" y="166" width="56" height="9" rx="3" fill="#000"/>
+      <path d="M86,178 L114,178 L106,188 L94,188 Z" fill="#000"/>
+      <circle cx="82" cy="84" r="10" fill="#000"/>
+      <circle cx="85" cy="80" r="3.5" fill="#fff"/>
+      <circle cx="118" cy="84" r="10" fill="#000"/>
+      <circle cx="121" cy="80" r="3.5" fill="#fff"/>
+      <ellipse cx="66" cy="104" rx="9" ry="6" fill="url(#dots)"/>
+      <ellipse cx="134" cy="104" rx="9" ry="6" fill="url(#dots)"/>
+      <path d="M88,104 Q100,116 112,104" fill="none" stroke="#000" stroke-width="5" stroke-linecap="round"/>
+      <path d="M86,140 Q93,128 100,140 Q107,128 114,140" fill="none" stroke="#000" stroke-width="3"/>
+    </g>
+
+    <!-- Accessories for the snow spirit -->
+    <g id="beanie">
+      <path d="M46,60 C46,8 154,8 154,60 Z" fill="url(#stripes)" stroke="#000" stroke-width="6" stroke-linejoin="round"/>
+      <rect x="40" y="52" width="120" height="18" rx="9" fill="#000"/>
+      <circle cx="100" cy="6" r="13" fill="#fff" stroke="#000" stroke-width="6"/>
+    </g>
+    <g id="sunglasses">
+      <path d="M30,90 H58 M142,90 H170" stroke="#000" stroke-width="5" stroke-linecap="round"/>
+      <rect x="56" y="80" width="42" height="28" rx="9" fill="#000"/>
+      <rect x="102" y="80" width="42" height="28" rx="9" fill="#000"/>
+      <path d="M96,88 Q100,84 104,88" fill="none" stroke="#000" stroke-width="5"/>
+      <path d="M64,88 L72,88 M110,88 L118,88" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <g id="umbrella">
+      <path d="M200,48 V158 Q200,172 186,168" fill="none" stroke="#000" stroke-width="5" stroke-linecap="round"/>
+      <path d="M140,50 Q200,-14 260,50 Q245,38 230,50 Q215,38 200,50 Q185,38 170,50 Q155,38 140,50 Z"
+            fill="url(#stripes)" stroke="#000" stroke-width="6" stroke-linejoin="round"/>
+      <path d="M14,40 q-5,9 0,12 q5,-3 0,-12 Z M8,80 q-5,9 0,12 q5,-3 0,-12 Z M24,10 q-5,9 0,12 q5,-3 0,-12 Z" fill="#000" stroke="#000" stroke-width="2"/>
+    </g>
+    <g id="partyhat">
+      <path d="M72,38 L104,-26 L130,38 Z" fill="url(#dots)" stroke="#000" stroke-width="6" stroke-linejoin="round"/>
+      <circle cx="104" cy="-30" r="9" fill="#000"/>
+      <path d="M150,10 l6,-6 M160,26 l9,0 M146,-6 l0,-9" stroke="#000" stroke-width="4" stroke-linecap="round"/>
+    </g>
+  </defs>
+
+  <rect width="960" height="660" fill="#fff"/>
+
+  <text x="480" y="40" text-anchor="middle" font-size="26" font-weight="bold">Lumi avatar proposals</text>
+
+  <!-- Row 1: three characters -->
+  <use xlink:href="#snowy" transform="translate(60,80)"/>
+  <use xlink:href="#owl"   transform="translate(380,80)"/>
+  <use xlink:href="#bulb"  transform="translate(700,80)"/>
+
+  <text x="160" y="300" text-anchor="middle" font-size="20" font-weight="bold">A · Snow spirit</text>
+  <text x="160" y="324" text-anchor="middle" font-size="15">"lumi" = snow (Finnish)</text>
+  <text x="480" y="300" text-anchor="middle" font-size="20" font-weight="bold">B · Owl</text>
+  <text x="480" y="324" text-anchor="middle" font-size="15">wise, knows weather and plans</text>
+  <text x="800" y="300" text-anchor="middle" font-size="20" font-weight="bold">C · Little bulb</text>
+  <text x="800" y="324" text-anchor="middle" font-size="15">"lumen" = light (Latin)</text>
+
+  <line x1="40" y1="352" x2="920" y2="352" stroke="#000" stroke-width="2" stroke-dasharray="6 6"/>
+  <text x="480" y="384" text-anchor="middle" font-size="20" font-weight="bold">Accessories for the day (example: snow spirit)</text>
+
+  <!-- Row 2: accessories, scaled 0.8 -->
+  <g transform="translate(50,425) scale(0.8)"><use xlink:href="#snowy"/><use xlink:href="#beanie"/></g>
+  <g transform="translate(275,425) scale(0.8)"><use xlink:href="#snowy"/><use xlink:href="#sunglasses"/></g>
+  <g transform="translate(490,425) scale(0.8)"><use xlink:href="#snowy"/><use xlink:href="#umbrella"/></g>
+  <g transform="translate(740,425) scale(0.8)"><use xlink:href="#snowy"/><use xlink:href="#partyhat"/></g>
+
+  <text x="130" y="630" text-anchor="middle" font-size="16">cold → beanie</text>
+  <text x="355" y="630" text-anchor="middle" font-size="16">sunny → sunglasses</text>
+  <text x="600" y="630" text-anchor="middle" font-size="16">rain → umbrella</text>
+  <text x="820" y="630" text-anchor="middle" font-size="16">birthday → party hat</text>
+</svg>

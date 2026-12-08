@@ -1,71 +1,84 @@
 # Lumi
 
-**Ein ruhiger Begleiter für Kinder: Musik, Hörspiele, Wetter und Kalender, ohne Smartphone und Tablet.**
+**A calm companion for kids: music, audio stories, weather and calendar – without a smartphone or tablet.**
 
-Lumi ist ein kleines Bediengerät mit e-Paper-Display auf Basis eines ESP32-S3. Kinder steuern es per Joystick oder Sprache. Die Wiedergabe läuft über einen HomePod mini. Lumi zeigt nur, was gerade gebraucht wird, hat keine App-Vielfalt, keinen endlosen Feed und kein grelles Display.
+Lumi is a small handheld device with an e-paper display, built on an ESP32-S3. Kids control it with a joystick or their voice. Audio plays on a HomePod mini via Apple Music. Lumi shows only what is needed right now: no app store, no endless feed, no glowing screen.
 
-Entstanden als Bastelprojekt für meine Tochter. Gedacht als Vorlage für andere Eltern, die etwas Ähnliches bauen wollen.
+It started as a hobby project for my daughter and is meant as a template for other parents who want to build something similar.
 
-> **Status:** Frühe Planungsphase. Noch nichts davon ist lauffähig.
+> **Status:** Early planning. Nothing here runs yet.
 
-## Warum der Name?
+## Why "Lumi"?
 
-- **lumen** (lat.) = Licht: Lumi bringt Licht ins Dunkel, mit Wetter, Terminen und Geschichten.
-- **lumi** (finn.) = Schnee: weiß und ruhig wie das e-Paper-Display.
+- **lumen** (Latin) = light: Lumi sheds a little light on the day – weather, plans and stories.
+- **lumi** (Finnish) = snow: white and calm, like the e-paper display.
 
-## Ziele
+## Goals
 
-- **Wenig Ablenkung:** wenige, klare Funktionen statt unendlicher Auswahl.
-- **Altersgerecht und mit Spaß:** große Symbole, eine freundliche Figur, einfache Bedienung.
-- **Neugier wecken:** Kinder sollen spielerisch erleben, wie Technik und KI funktionieren, und dürfen später selbst mitbasteln.
-- **Eltern behalten die Kontrolle:** Die Auswahl an Hörspielen und Musik legen die Eltern fest.
-- **Privatsphäre:** so viel wie möglich lokal, keine unnötigen Cloud-Dienste.
+- **Few distractions:** a handful of clear functions instead of endless choice.
+- **Age-appropriate and fun:** big icons, a friendly character, simple controls.
+- **Spark curiosity:** kids discover playfully how technology and AI work – and can tinker with it later.
+- **Parents stay in charge:** parents choose which stories and music are available.
+- **Privacy:** as much as possible stays local, no unnecessary cloud services.
 
-## Funktionen (geplant)
+## Planned features
 
-| Funktion | Beschreibung |
+| Feature | Description |
 |---|---|
-| Hörspiele & Musik | Kuratierte Auswahl als Kacheln, Wiedergabe auf dem HomePod mini |
-| Wiedergabesteuerung | Play/Pause, weiter, lauter/leiser (mit Obergrenze) |
-| Wetter | Heute und morgen als einfache Symbole |
-| Kalender | Was steht heute an? (Kita/Schule, Termine, Geburtstage) |
-| Sprache | „Lumi, spiel …“ – einfache Sprachbefehle |
-| Joystick | Navigation durch die Kacheln, Auswahl per Druck |
+| Stories & music | Curated tiles, played on the HomePod mini via Apple Music |
+| Playback control | Play/pause, next, volume (with a limit) |
+| Weather | Today and tomorrow as simple icons |
+| Calendar | What's on today? (kindergarten/school, appointments, birthdays) |
+| Voice | "Lumi, play …" – simple voice commands |
+| Joystick | Move through tiles, press to select |
+| Avatar | Lumi as a playful character that dresses up for the weather and the day |
 
-## Aufbau
+## How it fits together
 
 ```
-┌─────────────────┐        WLAN        ┌──────────────────────┐   AirPlay   ┌──────────────┐
-│  Lumi-Gerät     │ ◄────────────────► │  Bridge              │ ──────────► │ HomePod mini │
-│  ESP32-S3       │                    │  (z. B. Raspberry Pi,│             └──────────────┘
-│  e-Paper 3,97"  │                    │   Home Assistant     │
-│  Joystick, Mic  │                    │   oder Mac)          │ ──► Wetter, Kalender,
-│  Akku           │                    └──────────────────────┘     Spracherkennung
+┌─────────────────┐  HomeKit   ┌──────────────────────┐   Apple Music   ┌──────────────┐
+│  Lumi device    │ ─────────► │  Apple Home app      │ ──────────────► │ HomePod mini │
+│  ESP32-S3       │            │  (automations,       │                 │ (home hub)   │
+│  e-paper 3.97"  │            │   runs on HomePod)   │                 └──────────────┘
+│  joystick, mic  │            └──────────────────────┘
+│  battery        │ ──► weather, calendar (internet)
 └─────────────────┘
 ```
 
-Details: [docs/architektur.md](docs/architektur.md)
+Lumi shows up in the Apple Home app as a HomeKit accessory with a few buttons. Each button triggers a Home automation that plays a chosen album or playlist on the HomePod. Details: [docs/homepod.md](docs/homepod.md)
 
-## Repository-Struktur
+## The avatar
+
+Lumi gets a simple black-and-white character that looks crisp on e-paper. Accessories change with the weather or the day: a beanie when it's cold, sunglasses when it's sunny, a party hat on birthdays.
+
+Proposals: [docs/avatar.md](docs/avatar.md)
+
+![Avatar proposals](assets/avatar/proposals.svg)
+
+## Repository layout
 
 ```
-firmware/   Firmware für das ESP32-S3-Gerät (PlatformIO)
-bridge/     Dienst, der zwischen Lumi, HomePod und Online-Diensten vermittelt
-docs/       Architektur, Hardware, offene Fragen
-assets/     Symbole, Figur, Schriften für das e-Paper
+firmware/   Firmware for the ESP32-S3 device (PlatformIO)
+bridge/     Optional helper service in the home network (e.g. voice recognition)
+docs/       Architecture, hardware, open questions
+assets/     Icons, avatar, fonts for the e-paper display
 ```
 
-## Konfiguration und Geheimnisse
+## Configuration and secrets
 
-In diesem Repository liegen **keine** echten Zugangsdaten. Es gibt nur Beispieldateien mit Platzhaltern, zum Beispiel [`firmware/include/config.example.h`](firmware/include/config.example.h). Kopiere sie nach `config.h` und trage deine eigenen Werte ein. `config.h` wird von Git ignoriert.
+This repository contains **no** real credentials. There are only example files with placeholders, e.g. [`firmware/include/config.example.h`](firmware/include/config.example.h). Copy it to `config.h` and fill in your own values. `config.h` is ignored by Git.
 
-## Lizenz
+## Open questions
+
+Communication with the device, firmware updates, calendar setup: [docs/open-questions.md](docs/open-questions.md)
+
+## License
 
 - **Code:** [MIT](LICENSE)
-- **Dokumentation, Grafiken, Gehäusedateien:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de)
+- **Documentation, graphics, enclosure files:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
-Abhängigkeiten haben eigene Lizenzen. Einige e-Paper-Bibliotheken stehen zum Beispiel unter GPL-3.0. Siehe [docs/lizenzen.md](docs/lizenzen.md).
+Dependencies have their own licenses; some e-paper libraries, for example, are GPL-3.0. See [docs/lizenzen.md](docs/lizenzen.md).
 
-## Mitmachen
+## Contributing
 
-Ideen, Erfahrungen und Anpassungen für andere Boards sind willkommen, gerne als Issue oder Pull Request.
+Ideas, experiences and ports to other boards are welcome – as an issue or pull request.

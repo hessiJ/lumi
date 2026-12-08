@@ -1,13 +1,12 @@
-# Bridge
+# Bridge (optional)
 
-Der Dienst im Heimnetz, der zwischen dem Lumi-Gerät, dem HomePod mini und Online-Diensten vermittelt.
+An optional helper service in the home network for things that are too heavy for the ESP32.
 
-Geplant (siehe [../docs/architektur.md](../docs/architektur.md)):
+Planned (see [../docs/architecture.md](../docs/architecture.md)):
 
-- HomePod-Steuerung per AirPlay ([pyatv](https://pyatv.dev/))
-- Wetter über Open-Meteo
-- Kalender über einen ICS-Link
-- Spracherkennung
-- Liste der freigegebenen Hörspiele und Musik
+- Voice recognition, ideally local (e.g. Whisper)
+- Possibly: preparing calendar data or content lists
 
-Noch nicht implementiert.
+Audio playback does **not** need the bridge: it runs through HomeKit and the Home app, see [../docs/homepod.md](../docs/homepod.md).
+
+Not implemented yet.
