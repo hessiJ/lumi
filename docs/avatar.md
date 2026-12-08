@@ -14,16 +14,17 @@ Lumi gets a character that greets the child, reacts to input and dresses up for 
 
 ## Character
 
-Lumi is a little girl with bunches, arms and legs, shown in a playful pose: waving, one foot kicked up, head slightly tilted. No freckles or cheeks, so the face stays clean.
+Lumi is a little girl drawn with only circles and lines: a **big head on a tiny body**, one bunch, dot eyes – and her signature: an **antenna curl** growing out of her hair. It hints at technology and AI without turning her into a robot.
 
-There are two levels of detail:
+The antenna is also a status indicator:
 
-| | Version | Shapes | Use |
+| Mood | Antenna | Face and pose | Device state |
 |---|---|---|---|
-| 1 | Simple | Shoes, wave lines, open smile | Large, e.g. greeting screen |
-| 2 | Minimal | Only circles and lines: dot eyes, line smile, triangle dress | Everyday screen and small icons; still readable at 25 % |
+| Happy | Curled up | Eyes `^ ^`, open smile, waving, one foot kicked up | Idle, something nice happened |
+| Listening | Straight up, sending waves | Round eyes, small "o" mouth, hand at the head | Microphone is on |
+| Asleep | Drooping | Eyes closed, "Zzz" | Device sleeps, evening |
 
-Both share the same head position, so all accessories fit both.
+All moods stay readable down to 25 % (icon size).
 
 ## Accessories (ideas)
 
@@ -43,7 +44,8 @@ The calendar can drive accessories via keywords or emoji in the event title, e.g
 ## Next steps
 
 - [x] Pick a hairstyle: bunches
-- [ ] Pick the level of detail (simple or minimal)
+- [x] Level of detail: minimal, big head, antenna curl
+- [ ] Redraw accessories for the big head (antenna poking through the beanie)
 - [ ] Test on the real display (size, refresh, contrast)
 - [ ] Draw expressions (happy, listening, sleepy, surprised) and poses (waving, dancing)
 - [ ] Convert SVG to 1-bit bitmaps for the firmware (e.g. a script in `tools/`)
