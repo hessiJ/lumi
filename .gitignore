@@ -1,0 +1,27 @@
+# Lokale Konfiguration und Geheimnisse
+config.h
+*.secret
+*.secrets.*
+.env
+.env.*
+!.env.example
+secrets.yaml
+!secrets.example.yaml
+
+# PlatformIO
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# Python (Bridge)
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editor und System
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
